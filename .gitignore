@@ -1,0 +1,23 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+*.local
+
+# Netlify
+.netlify
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs and editors
+*.log
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.tsbuildinfo
